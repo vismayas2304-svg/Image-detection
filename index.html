@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Picture Detective 🔎</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🔎 Picture Detective</h1>
+
+        <p class="subtitle">
+            Look at the picture and choose the correct answer!
+        </p>
+
+        <!-- LEVEL AND PROGRESS -->
+        <div class="top-info">
+            <span id="level">Level 1</span>
+            <span id="questionNumber">Question 1 / 4</span>
+        </div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <!-- VOICE BUTTONS -->
+        <div class="voice-buttons">
+
+            <button id="listenButton">
+                🔊 Listen
+            </button>
+
+            <button id="muteButton">
+                🔇 Mute Voice
+            </button>
+
+        </div>
+
+        <!-- QUESTION -->
+        <div class="question-box">
+
+            <h2 id="question">
+                What is this?
+            </h2>
+
+        </div>
+
+        <!-- PICTURE -->
+        <div class="picture-container">
+
+            <img
+                id="picture"
+                src=""
+                alt="Picture"
+            >
+
+        </div>
+
+        <!-- ANSWER OPTIONS -->
+        <div id="options" class="options-container">
+        </div>
+
+        <!-- FEEDBACK -->
+        <div id="feedback"></div>
+
+        <!-- SCORE -->
+        <div class="score">
+            ⭐ Score: <span id="score">0</span>
+        </div>
+
+        <!-- NEXT BUTTON -->
+        <button
+            id="nextButton"
+            class="next-button"
+            disabled
+        >
+            Next Picture ➡️
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
